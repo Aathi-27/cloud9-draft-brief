@@ -87,11 +87,11 @@ included, and nothing here recreates Riot content.
 
 ## Built with JetBrains
 
-<!-- Fill this in from the real session. Do not claim tooling that was not used. -->
+> **TODO:** Fill this in from the real session. Do not claim tooling that was not used.
 
-- IDE: JetBrains <!-- PyCharm / IntelliJ IDEA / other -->
-- JetBrains Air and the coding agent used: <!-- Junie / other -->
-- What the agent actually did: <!-- the parts of the build it wrote or reviewed -->
+- IDE: JetBrains > **TODO:** PyCharm / IntelliJ IDEA / other
+- JetBrains Air and the coding agent used: > **TODO:** Junie / other
+- What the agent actually did: > **TODO:** the parts of the build it wrote or reviewed
 
 The `.idea` folder is committed as supporting evidence of the IDE session.
 
