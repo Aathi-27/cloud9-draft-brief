@@ -147,6 +147,7 @@ select{background:var(--panel);color:var(--ink);border:1px solid var(--line);bor
 .bt th,.bt td{text-align:right;padding:4px 12px 4px 0;border-bottom:1px solid var(--line)}
 .bt th{color:var(--dim);font-weight:500;font-size:10.5px;letter-spacing:.6px}
 .bt td:first-child,.bt th:first-child{text-align:left}
+.bt td+td,.bt th+th{text-align:left;padding-left:22px}
 .bt .pos{color:var(--ok)}.bt .neg{color:var(--warn)}.bt .zero{color:var(--dim)}
 footer{margin-top:20px;padding-top:13px;border-top:1px solid var(--line);color:var(--dim);font-size:11.5px;line-height:1.6}
 </style></head><body><div class='wrap'>
