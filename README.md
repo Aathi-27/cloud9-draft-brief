@@ -90,7 +90,7 @@ included, and nothing here recreates Riot content.
 - Tool: Junie CLI 26.12.2 (build 4327.12), headless, authenticated to the JetBrains account
 - What it did: wrote tests for series reconstruction in kit/brief_app.py, for the loader, and for the payload build
 - Review: one test was rejected, the exact-floating-point threshold test, because it only passed through a binary float artefact and the inclusive-threshold rule was already covered. Diffs were reviewed after the run; there is no per-hunk approval step to point at.
-- Evidence: commit 6d248f7 on branch junie/series-reconstruction-test, authored as him and disclosing that Junie wrote the tests; after the rejection the suite was mutation-tested with 13 single-line mutations and every one was caught
+- Evidence: commit 6d248f7 on branch junie/series-reconstruction-test, disclosing that Junie wrote the tests; one test was rejected on review and the suite was then mutation-tested with 13 single-line mutations, all caught
 
 Headless mode applies edits directly, so the evidence is the commits and the review, not an IDE session folder.
 
