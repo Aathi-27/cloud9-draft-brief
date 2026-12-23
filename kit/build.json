@@ -1,0 +1,15 @@
+{
+  "ide": "Junie CLI 26.12.2 (build 4327.12)",
+  "agent": "Junie",
+  "note": "Junie CLI 26.12.2 (build 4327.12), authenticated to the JetBrains account, ran scoped tasks against this repository. Every diff was reviewed after the run.",
+  "steps": [
+    {
+      "tool": "Junie",
+      "what": "wrote tests for series reconstruction in kit/brief_app.py, for the loader, and for the payload build"
+    },
+    {
+      "tool": "Review",
+      "what": "commit 6d248f7 on branch junie/series-reconstruction-test, disclosing that Junie wrote the tests; one test was rejected on review and the suite was then mutation-tested with 13 single-line mutations, all caught"
+    }
+  ]
+}
