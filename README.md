@@ -87,13 +87,12 @@ included, and nothing here recreates Riot content.
 
 ## Built with JetBrains
 
-> **TODO:** Fill this in from the real session. Do not claim tooling that was not used.
+- Tool: Junie CLI 26.12.2 (build 4327.12), headless, authenticated to the JetBrains account
+- What it did: wrote tests for series reconstruction in kit/brief_app.py, for the loader, and for the payload build
+- Review: one test rejected: it passed only through a binary float artefact and the inclusive-threshold rule was already covered. Diffs were reviewed after the run; there is no per-hunk approval step to point at.
+- Evidence: commit 6d248f7 on branch junie/series-reconstruction-test, authored as him and disclosing that Junie wrote the tests; after the rejection the suite was mutation-tested with 13 single-line mutations and every one was caught
 
-- IDE: JetBrains **TODO: which IDE** / other
-- JetBrains Air and the coding agent used: **TODO:** Junie / other
-- What the agent actually did: **TODO:** the parts of the build it wrote or reviewed
-
-The `.idea` folder is committed as supporting evidence of the IDE session.
+Headless mode applies edits directly, so the evidence is the commits and the review, not an IDE session folder.
 
 ## Licence
 

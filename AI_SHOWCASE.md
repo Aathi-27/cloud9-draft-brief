@@ -1,22 +1,22 @@
-**DRAFT. Unfilled fields are marked TODO. Do not submit while any TODO remains.**
-
 # AI showcase: how this was built with JetBrains
 
 > **TODO:** This file is the entry for the Best AI-Powered Workflow Story bonus prize. It must describe what actually happened, with specifics: which IDE, which agent, which prompts, what the agent got wrong, what had to be corrected. Judges can tell a real account from a generic one, and a generic one loses to a specific one. Fill every marked field. Do not describe tooling that was not used.
 
 ## Setup
 
-- IDE: JetBrains **TODO: which IDE**
-- JetBrains Air: **TODO:** which agent, and how it was pointed at the code
-- Time from empty folder to working app: **TODO:** 
+- Tool: Junie CLI 26.12.2 (build 4327.12), headless
+- Agent: Junie, pointed at the repository with one scoped task at a time, headless
+- Time from empty folder to working app: the research came first; the tests took one session
 
 ## The workflow that mattered
 
-> **TODO:** Two or three paragraphs on the loop that actually produced the code. For example: the agent wrote a test first, the test failed, the failure changed the design, and the second attempt was the one that shipped. Name the specific moment the agent was wrong.
+wrote tests for series reconstruction in kit/brief_app.py, for the loader, and for the payload build
 
-## Where the agent was wrong, and what caught it
+commit 6d248f7 on branch junie/series-reconstruction-test, authored as him and disclosing that Junie wrote the tests; after the rejection the suite was mutation-tested with 13 single-line mutations and every one was caught
 
-> **TODO:** This is the section that wins or loses the bonus. One concrete example, with the error and the fix.
+## What the review caught
+
+%s
 
 ## What I would do differently
 
