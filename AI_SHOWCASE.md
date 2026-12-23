@@ -6,9 +6,9 @@
 
 ## Setup
 
-- IDE: JetBrains > **TODO:** PyCharm / IntelliJ IDEA
-- JetBrains Air: > **TODO:** which agent, and how it was pointed at the code
-- Time from empty folder to working app: > **TODO:** 
+- IDE: JetBrains **TODO: which IDE**
+- JetBrains Air: **TODO:** which agent, and how it was pointed at the code
+- Time from empty folder to working app: **TODO:** 
 
 ## The workflow that mattered
 
