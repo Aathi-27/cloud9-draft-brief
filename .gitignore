@@ -1,0 +1,10 @@
+# Match data is not ours to redistribute. See "Data" in README.md.
+data/
+*.csv
+*.zip
+
+# Build output
+out_app.html
+app.html
+__pycache__/
+*.pyc
