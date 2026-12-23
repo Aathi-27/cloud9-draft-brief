@@ -1,3 +1,5 @@
+**DRAFT. Unfilled fields are marked TODO. Do not submit while any TODO remains.**
+
 # Devpost text description (draft)
 
 Fill the marked fields before submitting. Everything not marked is final copy.
@@ -29,11 +31,11 @@ in the venue with no internet.
 
 ## How we built it
 
-<!-- Fill in the real JetBrains details: which IDE, JetBrains Air, and what the agent did. -->
+> **TODO:** Fill in the real JetBrains details: which IDE, JetBrains Air, and what the agent did.
 
-- JetBrains IDE: <!-- -->
-- JetBrains Air with: <!-- -->
-- What the agent wrote or reviewed: <!-- -->
+- JetBrains IDE: > **TODO:** 
+- JetBrains Air with: > **TODO:** 
+- What the agent wrote or reviewed: > **TODO:** 
 
 The research came first and it was not flattering. The first test showed the obvious product, "show the
 team's tendencies", loses to knowing nothing about the opponent: the raw team pick rate is worse than
@@ -67,4 +69,4 @@ and here is what I will not claim" is a decision aid a coach can defend to an an
 
 ## Built with
 
-<!-- Fill in after the build: python, jetbrains-ide, jetbrains-air, junie -->
+> **TODO:** Fill in after the build: python, jetbrains-ide, jetbrains-air, junie
