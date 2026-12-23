@@ -7,7 +7,7 @@ cannot be picked again, so the brief re-solves inside the shrinking pool.
 No server, no build step. Data is embedded as JSON and rendered client side, so the file opens
 from disk and works offline, which is what a demo needs.
 """
-import csv, json, sys, collections
+import csv, json, sys, collections, pathlib
 
 VOCAB = 170
 ROLES = ["top", "jng", "mid", "bot", "sup"]
@@ -163,9 +163,13 @@ footer{margin-top:20px;padding-top:13px;border-top:1px solid var(--line);color:v
 <div class='bt'><h3>WHAT THE CLAIMS ARE WORTH, MEASURED</h3>
 <p>Walk-forward on two seasons. For each team-patch window the estimator uses only that team's earlier games in the window and is scored on the picks that followed. Cells are the change against the league rate for the same role and patch: log loss in nats, then top-5 hit rate in percentage points, with a 95% interval bootstrapped over windows. Prior strength is chosen per window, which is why it is a column and not a constant.</p>
 <table id='bt'></table></div>
+<div class='bt' id='build' style='display:none'><h3>BUILT WITH</h3>
+<p id='buildline'></p>
+<table id='buildtable'></table></div>
 <footer>Each figure is measured on this team's games on this patch and shrunk toward the league rate for the same role and patch. Where the shrunk estimate sits inside the league range the claim is withheld rather than shown as a target. Bars are scaled to a 35% ceiling. Fearless lock-outs are the champions actually picked by either team in earlier games of that series. Source: Oracle's Elixir match data.</footer>
 </div>
 <script>
+const BUILD = __BUILD__;
 const DATA = __DATA__;
 const SERIES = __SERIES__;
 const ROLES = ['top','jng','mid','bot','sup'];
@@ -264,6 +268,14 @@ const BT={cols:['prior','2024 dLL','2024 dT5','2025H1 dLL','2025H1 dT5'],rows:[
   h+='</tr>';});
  h+='<tr><td colspan="5" style="border:0;padding-top:9px;color:var(--dim);font-size:11px;text-align:left">'+BT.note+'</td></tr>';
  document.getElementById('bt').innerHTML=h;})();
+(function(){
+  if(!BUILD || !BUILD.ide) return;
+  const el=document.getElementById('build'); el.style.display='block';
+  document.getElementById('buildline').textContent = BUILD.note || '';
+  let h='<tr><th>Tool</th><th>What it did</th></tr>';
+  (BUILD.steps||[]).forEach(r=>{ h+='<tr><td>'+r.tool+'</td><td>'+r.what+'</td></tr>'; });
+  document.getElementById('buildtable').innerHTML=h;
+})();
 </script></body></html>"""
 
 
@@ -273,7 +285,13 @@ def main():
     tp, lp, ln, sg = load(path)
     payload = build_payload(tp, lp, ln)
     series = build_series(sg, payload)
-    html = HTML.replace("__DATA__", json.dumps(payload)).replace("__SERIES__", json.dumps(series))
+    manifest = {}
+    mp = pathlib.Path(__file__).with_name("build.json")
+    if mp.exists():
+        manifest = json.loads(mp.read_text())
+    html = (HTML.replace("__DATA__", json.dumps(payload))
+                .replace("__SERIES__", json.dumps(series))
+                .replace("__BUILD__", json.dumps(manifest)))
     open(out, "w").write(html)
     print(f"wrote {out}: {len(payload)} teams, {sum(len(p) for p in payload.values())} team-patch windows, "
           f"{sum(len(v) for v in series.values())} series records")
