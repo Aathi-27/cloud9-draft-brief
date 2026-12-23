@@ -33,9 +33,9 @@ in the venue with no internet.
 
 > **TODO:** Fill in the real JetBrains details: which IDE, JetBrains Air, and what the agent did.
 
-- JetBrains IDE: > **TODO:** 
-- JetBrains Air with: > **TODO:** 
-- What the agent wrote or reviewed: > **TODO:** 
+- JetBrains IDE: **TODO:** 
+- JetBrains Air with: **TODO:** 
+- What the agent wrote or reviewed: **TODO:** 
 
 The research came first and it was not flattering. The first test showed the obvious product, "show the
 team's tendencies", loses to knowing nothing about the opponent: the raw team pick rate is worse than
